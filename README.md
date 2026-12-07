@@ -19,17 +19,17 @@
 
 <p><img src="./assets/section-projects.svg" alt="Featured Projects" width="100%"></p>
 
-### [MicroGuard AI — Architecture Risk Analyzer](https://github.com/Yayati7/MicroGuardAI)
+### &nbsp;&nbsp;&nbsp;&nbsp;[MicroGuard AI — Architecture Risk Analyzer](https://github.com/Yayati7/MicroGuardAI)
 
-**Java · Spring Boot · Spring Cloud · Kafka · Mistral API · Angular · GCP**
+&nbsp;&nbsp;&nbsp;&nbsp;**Java · Spring Boot · Spring Cloud · Kafka · Mistral API · Angular · GCP**
 
-Cloud-native architecture analysis with an event-driven AI pipeline. Uses OAuth2 with Keycloak, Kafka, Mistral API, MongoDB result caching, and an Angular interface with Google sign-in and per-user history.
+&nbsp;&nbsp;&nbsp;&nbsp;Cloud-native architecture analysis with an event-driven AI pipeline. Uses OAuth2 with Keycloak, Kafka, Mistral API, MongoDB result caching, and an Angular interface with Google sign-in and per-user history.
 
-### [MeetNest — Real-Time Video Conferencing](https://github.com/Yayati7/MeetNest)
+### &nbsp;&nbsp;&nbsp;&nbsp;[MeetNest — Real-Time Video Conferencing](https://github.com/Yayati7/MeetNest)
 
-**MERN · WebRTC · Socket.IO · Docker · AWS EC2**
+&nbsp;&nbsp;&nbsp;&nbsp;**MERN · WebRTC · Socket.IO · Docker · AWS EC2**
 
-Peer-to-peer video conferencing with room-based signaling, multi-participant video and audio, chat, and screen sharing. Includes JWT-secured rooms and GitHub Actions CI/CD deployment to AWS EC2.
+&nbsp;&nbsp;&nbsp;&nbsp;Peer-to-peer video conferencing with room-based signaling, multi-participant video and audio, chat, and screen sharing. Includes JWT-secured rooms and GitHub Actions CI/CD deployment to AWS EC2.
 
 ### Skills
 
