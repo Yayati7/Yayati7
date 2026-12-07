@@ -1,48 +1,46 @@
-<p align="center"><img src="./assets/profile-banner.svg" alt="Yayati Mann Singh, software engineer focused on backend and full stack systems" width="100%"></p>
+<p><img src="./assets/profile-banner.svg" alt="Yayati Mann Singh, Software Engineer focused on backend and full stack systems" width="100%"></p>
 
-# Hi, I’m Yayati 👋
+<p align="center"><a href="https://www.linkedin.com/in/yayati-singh-96783736b">LinkedIn</a> · <a href="https://portfolio5416.vercel.app/">Portfolio</a> · <a href="https://leetcode.com/u/yayati7">LeetCode</a></p>
 
-**Software Engineer | Backend & Full Stack**  
-I build backend systems and full-stack products, with a focus on Java, Spring Boot, microservices, and practical AI/ML integrations. I’m a Computer Science student at Manipal Institute of Technology, Bengaluru (2023–2027).
+<p><img src="./assets/section-about.svg" alt="About Me" width="100%"></p>
 
-- 🔭 Recent work: explainable AI job recommendations and architecture risk analysis
-- 🧰 Main tools: Java, Spring Boot, Spring Cloud, Kafka, React, Angular, Python, Docker
-- 🌱 Exploring: distributed systems, observability, and applied GenAI
-- 🔗 [LinkedIn](https://www.linkedin.com/in/yayati-singh-96783736b) · [Portfolio](https://portfolio5416.vercel.app/) · [LeetCode](https://leetcode.com/u/yayati7)
+- Computer Science student at Manipal Institute of Technology, Bengaluru (2023–2027), focused on backend and full stack engineering.
+- I build distributed services and practical AI features with Java, Spring Boot, and Python.
+- Recently completed a Software Engineer internship at IIT Delhi, building an explainable AI hiring platform.
 
-## Experience
+<p><img src="./assets/section-experience.svg" alt="Experience" width="100%"></p>
 
 ### Software Engineer Intern — IIT Delhi | May–July 2026
 
-- Built **IntelliHire**, an explainable AI job-recommendation platform using eight Spring Boot microservices, Eureka, an API Gateway, and JWT/OAuth2 security.
-- Developed a hybrid ML pipeline with FastAPI, PyTorch, and Sentence-Transformers, combining semantic similarity, skill match, and a trained prediction score.
-- Set up centralized observability with Grafana, Loki, and Promtail across six services.
-- Delivered a React 19 frontend with three role-based portals and contributed across requirements, documentation, deployment evaluation, and demos.
+- Built **IntelliHire**, an explainable AI job recommendation platform on eight Spring Boot microservices, with Eureka, an API Gateway, and JWT/OAuth2 security.
+- Developed a hybrid ML pipeline using FastAPI, PyTorch, and Sentence-Transformers to combine semantic similarity, skill match, and a trained prediction score.
+- Added centralized observability with Grafana, Loki, and Promtail across six services.
+- Delivered a React 19 frontend with three role-based portals and contributed to requirements, technical documentation, deployment evaluation, and demos.
 
-## Featured Projects
+<p><img src="./assets/section-projects.svg" alt="Featured Projects" width="100%"></p>
 
 ### [MicroGuard AI — Architecture Risk Analyzer](https://github.com/Yayati7/MicroGuardAI)
+
 **Java · Spring Boot · Spring Cloud · Kafka · Mistral API · Angular · GCP**
 
-Cloud-native architecture analysis tool with an event-driven AI pipeline. Uses OAuth2 with Keycloak, Kafka, Mistral API, MongoDB result caching, and an Angular interface with Google sign-in and per-user analysis history.
+Cloud-native architecture analysis with an event-driven AI pipeline. Uses OAuth2 with Keycloak, Kafka, Mistral API, MongoDB result caching, and an Angular interface with Google sign-in and per-user history.
 
 ### [MeetNest — Real-Time Video Conferencing](https://github.com/Yayati7/MeetNest)
+
 **MERN · WebRTC · Socket.IO · Docker · AWS EC2**
 
 Peer-to-peer video conferencing with room-based signaling, multi-participant video and audio, chat, and screen sharing. Includes JWT-secured rooms and GitHub Actions CI/CD deployment to AWS EC2.
 
-## Skills
-
-<p align="center"><img src="./assets/toolkit.svg" alt="Engineering toolkit: backend and cloud, AI and data, frontend and real time, and delivery and operations" width="100%"></p>
+### Skills
 
 - **Languages:** Java, C++, C, Python, JavaScript, TypeScript
-- **Backend & cloud:** Spring Boot, Spring Cloud, microservices, REST APIs, Node.js, Express, Kafka, JWT, OAuth2, Keycloak, Redis, AWS, GCP
-- **Frontend & real time:** React, Angular, WebRTC, Socket.IO
-- **AI/ML & data:** GenAI, LLMs, Mistral API, FastAPI, PyTorch, Sentence-Transformers, PostgreSQL, MongoDB
-- **DevOps & observability:** Docker, Docker Compose, Nginx, GitHub Actions, Grafana, Loki, Promtail, LogQL
+- **Backend and cloud:** Spring Boot, Spring Cloud, microservices, REST APIs, Node.js, Express, Kafka, JWT, OAuth2, Keycloak, Redis, AWS, GCP
+- **Frontend and real time:** React, Angular, WebRTC, Socket.IO
+- **AI/ML and data:** GenAI, LLMs, Mistral API, FastAPI, PyTorch, Sentence-Transformers, PostgreSQL, MongoDB
+- **DevOps and observability:** Docker, Docker Compose, Nginx, GitHub Actions, Grafana, Loki, Promtail, LogQL
 - **CS fundamentals:** DSA, OOP, operating systems, computer networks
 
-## Achievements
+<p><img src="./assets/section-achievements.svg" alt="Achievements" width="100%"></p>
 
 - Top 10 out of 106 teams at the Softway LOVE X AI Hackathon
 - 1800+ LeetCode contest rating; solved 300+ problems across coding platforms
